@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZ AI Hub - all your AI in one workspace, for Windows</title>
+<meta name="description" content="EZ AI Hub brings ChatGPT, Claude, Gemini, Grok and local AI into one Windows workspace with your own keys: chat, compare answers, AI teams, projects, workflows, spending limits and an approval center. $14.99 one time.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --teal:#19D3C5; --violet:#7C3AED; --dark:#0B1230; --bg:#F6F8FB; --card:#fff; --text:#1B2A3A; --muted:#5B6B7C; --orange:#F2811D; --orange-dark:#C56008; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  a { color:#1668B3; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header { background:radial-gradient(900px 500px at 50% 0%, #2a1a6b 0%, #070b20 70%); color:#fff; text-align:center; padding:48px 20px 56px; }
+  header img.icon { width:110px; height:110px; filter:drop-shadow(0 0 18px rgba(25,211,197,.55)); }
+  header h1 { font-size:44px; margin:14px 0 4px; letter-spacing:1px; }
+  header .tag { color:var(--teal); font-size:20px; margin:0 0 26px; }
+  header p.sub { max-width:660px; margin:0 auto 30px; font-size:18px; color:#D6E2EE; }
+  .btn { display:inline-block; padding:18px 34px; border-radius:10px; font-size:22px; font-weight:700; text-decoration:none; color:#fff; margin:6px; transition:transform .1s, background .15s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn-dl { background:var(--orange); } .btn-dl:hover { background:var(--orange-dark); }
+  .btn small { display:block; font-size:13px; font-weight:400; opacity:.9; }
+  .free { margin:14px 0 0; font-size:16px; color:#D6E2EE; }
+  .hero { max-width:1100px; margin:34px auto 0; padding:0 20px; }
+  .hero img { width:100%; border-radius:12px; border:1px solid #27355a; box-shadow:0 20px 60px rgba(0,0,0,.5); }
+  .hero p { color:#9FB6CC; font-size:13px; margin:8px 0 0; }
+  section { padding:44px 0; }
+  h2 { color:#1d1f5e; font-size:30px; margin:0 0 18px; text-align:center; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px,1fr)); gap:20px; }
+  .card { background:var(--card); border:1px solid #DCE4EC; border-radius:14px; padding:24px; }
+  .card .em { font-size:44px; }
+  .card h3 { margin:8px 0 6px; color:#1d1f5e; font-size:22px; }
+  .card p { margin:0; color:var(--muted); }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:18px; }
+  .shots figure { margin:0; }
+  .shots img { width:100%; border-radius:10px; border:1px solid #DCE4EC; box-shadow:0 10px 30px rgba(12,59,102,.18); }
+  .shots figcaption { color:var(--muted); font-size:14px; text-align:center; margin-top:6px; }
+  .price { background:#E8F1FA; text-align:center; }
+  .price p { max-width:660px; margin:0 auto 20px; font-size:18px; }
+  .steps { background:var(--card); border:1px solid #DCE4EC; border-radius:14px; padding:24px 30px; max-width:760px; margin:0 auto; }
+  .steps ol { margin:0; padding-left:22px; font-size:17px; }
+  .steps li { margin:10px 0; }
+  .note { background:#FDEEDD; border-left:5px solid var(--orange); padding:14px 18px; border-radius:8px; margin-top:18px; }
+  .faq details { background:var(--card); border:1px solid #DCE4EC; border-radius:10px; padding:12px 18px; margin:10px auto; max-width:760px; }
+  .faq summary { font-weight:700; cursor:pointer; color:#1d1f5e; font-size:17px; }
+  footer { background:#070b20; color:#9FB6CC; text-align:center; padding:26px 20px; font-size:14px; }
+  footer a { color:#D6E2EE; }
+  @media (max-width:600px) { header h1 { font-size:32px; } .btn { font-size:18px; padding:16px 22px; display:block; } }
+</style>
+</head>
+<body>
+
+<header>
+  <img class="icon" src="img/icon.png" alt="EZ AI Hub icon">
+  <h1>EZ AI HUB</h1>
+  <p class="tag">All Your AI. One Powerful Workspace.</p>
+  <p class="sub">Use ChatGPT, Claude, Gemini, Grok, OpenRouter and free local AI (Ollama, LM Studio) side by side in one
+     Windows app, with your own accounts. Compare answers, build AI teams, run workflows on your projects &mdash; with
+     spending limits and nothing happening without your approval.</p>
+  <a class="btn btn-dl" href="https://azagba4.gumroad.com/l/ezaihub" target="_blank" rel="noopener">🛒&nbsp; Buy on Gumroad &mdash; $14.99
+     <small>Version 1.0.0 &middot; 52 MB &middot; Windows 10 / 11 (64-bit)</small></a>
+  <p class="free">$14.99 one time. No ads, no subscription. One key works on up to 5 of your own computers.</p>
+  <div class="hero">
+    <img src="img/dashboard.jpg" alt="EZ AI Hub dashboard: AI assistants, connector status, task board, approval queue and usage">
+    <p>The Dashboard on a fresh install. Your AI services, projects, approvals and spending all in one place.</p>
+  </div>
+</header>
+
+<section class="wrap">
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><div class="em">💬</div><h3>Multi-AI chat</h3>
+      <p>Ask one AI, or tick several and compare their answers side by side. Attach files and images, keep
+      conversations and export them.</p></div>
+    <div class="card"><div class="em">👥</div><h3>AI teams</h3>
+      <p>Give different AIs roles &mdash; researcher, writer, reviewer &mdash; and let them work on a task together
+      while you watch each step.</p></div>
+    <div class="card"><div class="em">📁</div><h3>Projects &amp; shared workspace</h3>
+      <p>Point a project at a folder and tick exactly which files the AI may read. Anything it changes is saved with
+      a backup of the previous version.</p></div>
+    <div class="card"><div class="em">🔁</div><h3>Workflows &amp; automations</h3>
+      <p>Chain steps into reusable workflows and run them on a schedule. Prompt library included.</p></div>
+    <div class="card"><div class="em">💵</div><h3>Usage &amp; cost</h3>
+      <p>See what every request cost, by model and by project. Set daily and monthly limits; requests stop before
+      a limit is passed. Switch off any model you don't want used.</p></div>
+    <div class="card"><div class="em">🛡️</div><h3>Approvals &amp; security</h3>
+      <p>Every action that changes something outside the chat waits for your OK with a preview. Messages, posts,
+      deletions and purchases always need a person. Full audit log.</p></div>
+    <div class="card"><div class="em">🔑</div><h3>Your keys stay yours</h3>
+      <p>API keys are stored encrypted on your PC with Windows protection and are never written to logs. Nothing is
+      sent to us.</p></div>
+    <div class="card"><div class="em">🔌</div><h3>Connectors</h3>
+      <p>Local folders, GitHub, Slack, Notion, any REST API and local MCP servers, each with clear permissions.
+      A connector shows "Connected" only after a live test passes.</p></div>
+    <div class="card"><div class="em">🏠</div><h3>Free local AI</h3>
+      <p>Works with Ollama and LM Studio on your own PC &mdash; private and free &mdash; as well as with cloud AI.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>A closer look</h2>
+  <div class="shots">
+    <figure><img src="img/chat.jpg" alt="Multi-AI chat page" loading="lazy"><figcaption>Multi-AI chat: one question, several AIs, answers side by side</figcaption></figure>
+    <figure><img src="img/connectors.jpg" alt="Connectors page" loading="lazy"><figcaption>Connectors: each with its permissions; "Connected" only after a live test</figcaption></figure>
+    <figure><img src="img/approvals.jpg" alt="Approvals and security page" loading="lazy"><figcaption>Approvals &amp; Security: choose the safety mode, approve actions, read the audit log</figcaption></figure>
+  </div>
+  <p style="text-align:center;color:var(--muted);font-size:14px;margin-top:14px">Screenshots of a fresh install, before any AI service is added.</p>
+</section>
+
+<section class="price">
+  <div class="wrap">
+    <h2>One price, yours to keep</h2>
+    <p>EZ AI Hub costs $14.99, once. You get a license key on your Gumroad receipt, one key works on up to 5 of your
+       computers, and updates are included. <b>AI services are billed separately</b> by the provider you choose
+       (or use free local AI).</p>
+    <a class="btn btn-dl" href="https://azagba4.gumroad.com/l/ezaihub" target="_blank" rel="noopener">🛒&nbsp; Buy on Gumroad &mdash; $14.99</a>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>How to install</h2>
+  <div class="steps">
+    <ol>
+      <li>Click <b>Buy on Gumroad</b> above. Your Gumroad receipt has the download link and your license key.</li>
+      <li>Double-click <b>EZ-AI-Hub-Setup.exe</b>, then Next, Install, Finish. No administrator rights are needed.
+          (Prefer no installer? Use the portable zip: extract it and run <b>EZ AI Hub.exe</b>.)</li>
+      <li>The first time it opens, paste the license key from your receipt and click <b>Activate</b>.</li>
+      <li>Go to <b>Settings &rarr; AI Providers</b>, add a provider (Ollama is free and local), paste your own API key
+          if it needs one, and press <b>Test</b>.</li>
+    </ol>
+    <div class="note"><b>Seeing a blue "Windows protected your PC" box?</b> That's Windows being careful with any new
+      program from a small maker. Click <b>More info</b>, then <b>Run anyway</b>.</div>
+  </div>
+</section>
+
+<section class="wrap faq">
+  <h2>Questions</h2>
+  <details><summary>Do I need my own AI accounts?</summary><p>Yes, for cloud AI: you use your own API keys from OpenAI,
+    Anthropic, Google, xAI, OpenRouter and others, and they bill you directly. Note that consumer subscriptions such as
+    ChatGPT Plus or Claude Pro usually don't include API access. Local AI with Ollama or LM Studio is free.</p></details>
+  <details><summary>Can the AI change my files or send messages on its own?</summary><p>Not without you. In the
+    default Approval mode every action waits for your click with a preview. Messages, posts, deletions, purchases and
+    commands always need a person, whatever the mode.</p></details>
+  <details><summary>Where are my keys and chats stored?</summary><p>On your PC only. Keys are encrypted with Windows
+    data protection and never logged.</p></details>
+  <details><summary>Can it run up a big bill?</summary><p>You set daily and monthly limits in Usage &amp; Cost; requests
+    stop before a limit is passed. Costs are estimates based on the prices in the app &mdash; your provider's bill is
+    the final word.</p></details>
+  <details><summary>Google, Microsoft and Dropbox connectors?</summary><p>They show "Requires setup" in this version:
+    they need an app registration with those companies that isn't finished yet. They are never shown as connected until
+    they really work.</p></details>
+  <details><summary>Does it work on a Mac or phone?</summary><p>No &mdash; it's for Windows 10 and 11 (64-bit).</p></details>
+  <details><summary>I lost my license key</summary><p>It's on your Gumroad receipt email, and in your Gumroad library at
+    gumroad.com/library.</p></details>
+</section>
+
+<footer>
+  <div class="wrap">
+    EZ AI Hub 1.0.0 &middot; by Dr. Szaba &middot;
+    <a href="https://github.com/DrSzaba/ez-ai-hub/releases" target="_blank" rel="noopener">All versions</a> &middot;
+    <a href="https://azagba4.gumroad.com/l/ezaihub" target="_blank" rel="noopener">Buy on Gumroad</a><br>
+    Uses PDFsharp/MigraDoc (MIT), PdfPig (Apache-2.0), SQLite and Microsoft .NET. &copy; 2026 Dr. Szaba.
+  </div>
+</footer>
+
+</body>
+</html>
