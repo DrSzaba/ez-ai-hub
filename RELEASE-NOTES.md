@@ -1,3 +1,25 @@
+EZ AI Hub 1.1.1 - $14.99 on Gumroad: https://azagba4.gumroad.com/l/ezaihub
+
+What's new
+- The AIs can use your connections. A new "Use my connections" box next to Send (on by default) reads your connected Local folder, GitHub, Notion and Slack before your question goes out, and gives what it finds to every AI you ticked.
+  - Read-only: nothing in those accounts is changed, posted or deleted.
+  - Under your question you see what was read, for example "GitHub (19 repos, 2 opened)".
+  - Mention a file, repository or page by name to have it read in full.
+- Better default model for each AI. When you test a provider, EZ AI Hub now picks a known chat model and skips image, voice and preview models (this fixes a Gemini "Developer instruction is not enabled" error).
+- Grok 4.7 price added, so its cost shows. Missing built-in prices are filled in on start; prices you set yourself are never changed.
+
+Your data is kept
+- Updating keeps your conversations, settings, prompts, projects, keys and connections.
+
+Install
+- Download EZ-AI-Hub-Setup.exe and run it (per-user install, no administrator rights), or use EZ-AI-Hub-portable.zip. Installing over 1.0.x or 1.1.0 updates it in place.
+- Not code-signed yet: if Windows shows "Windows protected your PC", click More info, then Run anyway.
+
+Checksums (SHA-256)
+- EZ-AI-Hub-Setup.exe     F48D334BA25AE5785CE774FAD9CD66CD2D06ABCEC81C6F1160D076398E145250
+- EZ-AI-Hub-portable.zip  01F6CC54E46C2263E4C03610663EEB927F1C0AB20B8D9F1B1F507EFAE9B67F2B
+
+
 EZ AI Hub 1.1.0 - $14.99 on Gumroad: https://azagba4.gumroad.com/l/ezaihub
 
 What's new
