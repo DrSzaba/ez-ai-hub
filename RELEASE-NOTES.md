@@ -1,3 +1,24 @@
+EZ AI Hub 1.1.2 - $14.99 on Gumroad: https://azagba4.gumroad.com/l/ezaihub
+
+What's new
+- Gmail and Google Calendar. Connect them on the Connectors page, and the AIs can read your recent emails and your next two weeks of events when "Use my connections" is on.
+  - Read-only: EZ AI Hub cannot send, delete or change email or events.
+  - You sign in with your own free Google Cloud app (Client ID and secret). The Set up box explains the steps.
+- Safer folder reading. Files and folders whose names look private (passwords, passport, ID, SSN, tax, bank, PIN, credentials, secret, wallet) are never shown to the AIs, even inside your connected folder.
+- Bigger folders. The connected folder can hold up to 20,000 files, and a file you name in your question is read first so it is not cut off.
+
+Your data is kept
+- Updating keeps your conversations, settings, prompts, projects, keys and connections.
+
+Install
+- Download EZ-AI-Hub-Setup.exe and run it (per-user install, no administrator rights), or use EZ-AI-Hub-portable.zip. Installing over 1.0.x or 1.1.x updates it in place.
+- Not code-signed yet: if Windows shows "Windows protected your PC", click More info, then Run anyway.
+
+Checksums (SHA-256)
+- EZ-AI-Hub-Setup.exe     4BEA2A6C7127B46012EED959E3543B96F25B1E7A94861FF8185EAEAA1B37AA79
+- EZ-AI-Hub-portable.zip  E5613E7BCB64F726FA88359AAA0B45009BD410C5E01524513DEAA02C35000B81
+
+
 EZ AI Hub 1.1.1 - $14.99 on Gumroad: https://azagba4.gumroad.com/l/ezaihub
 
 What's new
